@@ -151,8 +151,3 @@ Edita el archivo `cypress.config.js` para:
 - Modificar la resolución de pantalla
 - Habilitar/deshabilitar videos y screenshots
 - Configurar URLs base
-
-### Agregar más tests
-1. Crea nuevos archivos `.cy.js` en la carpeta `cypress/e2e/`
-2. Sigue la estructura de los tests existentes
-3. Ejecuta `npx cypress open` para ver los nuevos tests
