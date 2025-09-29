@@ -1,0 +1,19 @@
+{
+  "name": "actividad-cypress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:headless": "cypress run",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "keywords": ["cypress", "testing", "e2e", "api", "integration"],
+  "author": "",
+  "license": "ISC",
+  "description": "Proyecto de ejemplo para practicar pruebas de integración con APIs usando Cypress",
+  "devDependencies": {
+    "cypress": "^15.3.0"
+  }
+}
